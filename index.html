@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mistu's Universe 2027 ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="fireworks"></canvas>
+
+    <nav>
+        <span>❤️ MISTU'S UNIVERSE</span>
+        <span>2027 ✨</span>
+    </nav>
+
+    <section class="hero">
+        <div class="heart">💗</div>
+        <p class="small">A SPECIAL SURPRISE FOR SOMEONE SPECIAL</p>
+
+        <h1>Happy New Year<br>Mistu! 🎆</h1>
+
+        <p class="intro">
+            A new year, a new chapter, and a thousand
+            little reasons to make you smile.
+        </p>
+
+        <button onclick="startSurprise()">
+            Begin Your Surprise 💌
+        </button>
+    </section>
+
+    <section id="surprises" class="section hidden">
+
+        <h2>A Little Something For You 💕</h2>
+        <p>Three little surprises, made with love.</p>
+
+        <div class="gift-card">
+            <div class="emoji">💌</div>
+            <h3>Your Secret Love Letter</h3>
+            <button onclick="openLetter()">Open Letter</button>
+            <p id="letter" class="hidden">
+                Dear Mistu ❤️<br><br>
+                You make ordinary days feel special.
+                I hope this new year brings you endless
+                happiness, beautiful memories and countless
+                reasons to smile.<br><br>
+                Thank you for being my favourite person.
+                I wish to create many more beautiful
+                memories with you.<br><br>
+                Happy New Year, my Mistu! ❤️<br><br>
+                With love,<br>
+                Your Raju 💗
+            </p>
+        </div>
+
+        <div class="gift-card">
+            <div class="emoji">🎁</div>
+            <h3>Your Mystery Gift</h3>
+            <button onclick="openGift()">Open Your Gift</button>
+            <p id="gift" class="hidden">
+                🎉 SURPRISE! 🎉<br><br>
+                Your gift is 365 new chances to smile,
+                laugh and create beautiful memories.
+                And I hope I get to be part of them. ❤️
+            </p>
+        </div>
+
+    </section>
+
+    <section id="game" class="section hidden">
+        <h2>💕 A Sweet Little Game 💕</h2>
+        <p>Let's see how well you know us!</p>
+
+        <div class="game-card">
+            <p id="progress">Question 1 of 5</p>
+            <h3 id="question">Loading...</h3>
+
+            <div id="answers"></div>
+
+            <p id="feedback"></p>
+            <p id="score"></p>
+
+            <button id="nextBtn" class="hidden"
+                onclick="nextQuestion()">
+                Next Question ❤️
+            </button>
+        </div>
+    </section>
+
+    <section id="ending" class="section hidden">
+        <div class="heart">❤️</div>
+        <h1>You're My Favourite Surprise!</h1>
+        <p>
+            No matter what this year brings,
+            I hope it brings us more reasons to smile.
+        </p>
+        <h2>Happy New Year 2027, Mistu! 🎆</h2>
+        <p>Forever sending you love. 💗</p>
+    </section>
+
+    <footer>
+        Made with endless love for Mistu ❤️
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
